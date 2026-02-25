@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pin Code Validation</title>
+</head>
+<body>
+
+<input type="text" id="pin" placeholder="Enter Pin Code">
+<button onclick="checkPin()">Validate</button>
+
+<p id="result"></p>
+
+<script>
+    function checkPin() {
+        var pin = document.getElementById("pin").value;
+        var pattern = /^\d{6}$/;
+
+        if (pattern.test(pin)) {
+            document.getElementById("result").innerText = "Valid Pin Code";
+        } else {
+            document.getElementById("result").innerText = "Invalid Pin Code";
+        }
+    }
+</script>
+
+</body>
+</html>

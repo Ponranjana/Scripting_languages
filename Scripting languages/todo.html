@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo</title>
+</head>
+<body>
+
+<input type="text" id="task">
+<button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+    let arr = [];
+
+    function addTask() {
+        let value = document.getElementById("task").value;
+        if (value != "") {
+            arr.push(value);
+        }
+
+        let output = "";
+        for (let i = 0; i < arr.length; i++) {
+            output += "<li>" + arr[i] + "</li>";
+        }
+
+        document.getElementById("list").innerHTML = output;
+        document.getElementById("task").value = "";
+    }
+</script>
+
+</body>
+</html>

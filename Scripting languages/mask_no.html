@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mask Mobile Number</title>
+</head>
+<body>
+
+<input type="text" id="mobile" placeholder="Enter mobile number">
+<button onclick="maskNumber()">Mask</button>
+
+<p id="result"></p>
+
+<script>
+    function maskNumber() {
+        var num = document.getElementById("mobile").value;
+        var masked = num.replace(/\d(?=\d{4})/g, "*");
+        document.getElementById("result").innerText = masked;
+    }
+</script>
+
+</body>
+</html>

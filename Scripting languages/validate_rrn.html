@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Validation</title>
+</head>
+<body>
+
+<input type="text" id="regno" placeholder="Enter Registration Number">
+<button onclick="checkReg()">Validate</button>
+
+<p id="output"></p>
+
+<script>
+    function checkReg() {
+        var reg = document.getElementById("regno").value;
+        var pattern = /^[A-Z]{2}\d{2}[A-Z]{3}\d{3}$/;
+
+        if (pattern.test(reg)) {
+            document.getElementById("output").innerText = "Valid Registration Number";
+        } else {
+            document.getElementById("output").innerText = "Invalid Registration Number";
+        }
+    }
+</script>
+
+</body>
+</html>
